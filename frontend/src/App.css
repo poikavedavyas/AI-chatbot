@@ -1,0 +1,212 @@
+.chat-container {
+  width: 500px;
+  margin: 50px auto;
+  padding: 20px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.chat-title {
+  color: blue;
+  text-align: center;
+  font-size: 30px;
+}
+
+.chat-history {
+  margin-top: 20px;
+}
+
+.message {
+  padding: 12px 16px;
+  margin: 10px 0;
+  border-radius: 12px;
+  max-width: 75%;
+  width: fit-content;
+}
+
+.message.user {
+  background-color: #d1e7ff;
+  margin-left: auto;
+}
+
+.message.assistant {
+  background-color: #eeeeee;
+  margin-right: auto;
+}
+
+.input-area {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.input-area input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.input-area button {
+  padding: 12px 20px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.input-area button:hover {
+  background-color: #1d4ed8;
+}
+
+.input-area button:disabled {
+  background-color: #999;
+  cursor: not-allowed;
+}
+
+.message p {
+  margin: 8px 0;
+  line-height: 1.6;
+}
+
+.message h1,
+.message h2,
+.message h3 {
+  margin: 12px 0;
+}
+
+.message ul,
+.message ol {
+  padding-left: 24px;
+}
+
+.message table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 12px 0;
+}
+
+.message th,
+.message td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: left;
+}
+
+.message pre {
+  overflow-x: auto;
+  padding: 12px;
+  background: #f4f4f4;
+  border-radius: 8px;
+}
+
+.message code {
+  background: #f1f1f1;
+  padding: 2px 4px;
+  border-radius: 4px;
+}
+
+.sidebar {
+  width: 250px;
+  height: 100vh;
+  background-color: #202123;
+  color: white;
+  padding: 20px;
+  position: fixed;
+  left: 0;
+  top: 0;
+  box-sizing: border-box;
+}
+
+.sidebar h2 {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.conversation-item {
+  padding: 12px;
+  margin-bottom: 8px;
+  background-color: #343541;
+  border-radius: 8px;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+
+.conversation-item {
+  padding: 12px;
+  margin: 5px 0;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.conversation-item:hover {
+  background-color: #eeeeee;
+}
+
+.conversation-item.active {
+  background-color: #d1e7ff;
+  font-weight: bold;
+}
+
+.conversation-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  margin: 5px 0;
+  border-radius: 8px;
+}
+
+.conversation-item span {
+  flex: 1;
+  cursor: pointer;
+}
+
+.conversation-item:hover {
+  background-color: #eeeeee;
+}
+
+.conversation-item.active {
+  background-color: #d1e7ff;
+  font-weight: bold;
+}
+
+.conversation-item button {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.login-container {
+  width: 350px;
+  margin: 100px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.login-container input {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.login-container button {
+  padding: 12px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
