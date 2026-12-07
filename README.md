@@ -8,4 +8,4 @@ A full-stack AI chatbot built using React, FastAPI, PostgreSQL and Docker.
 - Persistent chat history
 - Docker Compose support
 
-Project status: Under development
+Project status: Production ready
