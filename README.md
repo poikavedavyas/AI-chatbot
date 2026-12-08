@@ -8,3 +8,10 @@ A full-stack AI chatbot built using React, FastAPI, PostgreSQL and Docker.
 - Persistent chat history
 - Docker Compose support
 
+## Technologies Used
+
+- Frontend: React
+- Backend: FastAPI
+- Database: PostgreSQL
+- AI: Groq API
+- Containerization: Docker and Docker Compose
