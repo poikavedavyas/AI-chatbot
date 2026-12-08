@@ -1,17 +1,24 @@
 # AI Chatbot
 
-A full-stack AI chatbot built using React, FastAPI, PostgreSQL and Docker.
+Full-stack AI chatbot built using React, FastAPI,
+PostgreSQL and Docker.
 
 ## Features
-- User authentication using JWT
+- JWT authentication
 - AI-powered conversations
 - Persistent chat history
+- Rate limiting
 - Docker Compose support
 
-## Technologies Used
+## Tech Stack
+- React
+- FastAPI
+- PostgreSQL
+- Groq API
+- Docker
 
-- Frontend: React
-- Backend: FastAPI
-- Database: PostgreSQL
-- AI: Groq API
-- Containerization: Docker and Docker Compose
+## Setup
+Instructions for running the project locally.
+
+## API Documentation
+Visit http://localhost:8000/docs
